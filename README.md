@@ -41,7 +41,7 @@ Marketplace oficial do plugin **Legalized Jur** para Claude Code, Claude Desktop
 4. Cole a URL deste repositorio:
 
 ```
-https://github.com/sbroggioadv/legalized-jur-marketplace
+https://github.com/Ia-Combativa-Market-Place/legalized-jur-marketplace
 ```
 
 5. Clique em **Sincronizar**
@@ -53,7 +53,7 @@ https://github.com/sbroggioadv/legalized-jur-marketplace
 ## Instalacao via Claude Code (CLI)
 
 ```bash
-claude plugin marketplace add sbroggioadv/legalized-jur-marketplace
+claude plugin marketplace add Ia-Combativa-Market-Place/legalized-jur-marketplace
 claude plugin install legalized-jur@legalized-jur-marketplace
 ```
 
